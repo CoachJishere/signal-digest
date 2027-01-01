@@ -4,6 +4,9 @@ All notable changes to Gimme Gimme are documented here.
 
 ## [Unreleased]
 
+### Removed
+- 2027-01-01: project shut down; the scheduled GitHub Actions workflow is disabled. See [ADR 0002](docs/adr/0002-shut-down-project.md)
+
 ### Added
 - `config-mysterymaker.json` profile for Reddit monitoring — scans subreddits for murder mystery party discussions to flag engagement opportunities for mysterymaker.party
 - Keyword filter support in ingestion pipeline — configs can specify `keyword_filter` array to pre-filter items before scoring
